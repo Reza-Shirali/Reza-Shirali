@@ -3,7 +3,7 @@
 <h3>😎 About Me:</h3>
 
 
-- 💻 Junior Front end Developer
+- 💻 MidLevel Front end Developer
 - 🎓 Software Engineering
 - 💼 Working as Midlevel Front end Developer
 - ❤️‍🔥 React Developer
