@@ -7,10 +7,9 @@
 </p>
 
 <h1 align="center">Reza Shirali | رضا شیرالی</h1>
-<p align="center"><strong>Senior Front-End Developer · AI Specialist</strong><br/>توسعه‌دهنده ارشد فرانت‌اند | متخصص هوش مصنوعی</p>
+<p align="center"><strong>Senior Front-End Developer · AI Specialist</strong></p>
 <p align="center">
-  <a href="https://pandnet.ir"><img src="https://img.shields.io/badge/PORTFOLIO-PandNet-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/reza-shirali-757890287/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="https://instagram.com/irezashirali/"><img src="https://img.shields.io/badge/INSTAGRAM-irezashirali-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
   <a href="https://t.me/irezashirali/"><img src="https://img.shields.io/badge/TELEGRAM-Message-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
 </p>
 
@@ -95,5 +94,5 @@ I'm interested in meaningful web projects, product development and opportunities
 
 </div>
 
-<p align="center"><a href="https://www.linkedin.com/in/reza-shirali-757890287/">LinkedIn</a> · <a href="https://t.me/irezashirali/">Telegram</a> · <a href="https://github.com/Reza-Shirali?tab=repositories">GitHub repositories</a></p>
+<p align="center"><a href="https://instagram.com/irezashirali/">Instagram</a> · <a href="https://t.me/irezashirali/">Telegram</a> · <a href="https://github.com/Reza-Shirali?tab=repositories">GitHub repositories</a></p>
 <p align="center"><sub>Design with purpose. Build with care.</sub></p>
