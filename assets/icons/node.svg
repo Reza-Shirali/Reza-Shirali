@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="96" viewBox="0 0 112 96" role="img" aria-label="Node.js">
+<defs><linearGradient id="card" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#122C36"/><stop offset="1" stop-color="#0B1C24"/></linearGradient></defs>
+<rect x="1" y="1" width="110" height="94" rx="14" fill="url(#card)" stroke="#86EFAC" stroke-opacity=".46"/>
+<circle cx="56" cy="37" r="29" fill="#86EFAC" fill-opacity=".08"/>
+<g color="#86EFAC"><path d="m56 13 23 13v25L56 64 33 51V26z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="m44 31 8 7-8 7m12 0h12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g><rect x="47" y="68" width="18" height="2" rx="1" fill="#86EFAC"/>
+<text x="56" y="83" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="12" fill="#F1F5F9">Node.js</text>
+</svg>

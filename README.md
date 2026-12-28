@@ -15,7 +15,7 @@
 
 ---
 
-## 01 / About me
+## 👋 01 / About me
 
 I'm Reza, a senior front-end developer and AI specialist focused on building modern, responsive web applications. I work with React, Next.js and Tailwind CSS, with an emphasis on clean component architecture, usability, performance and maintainable code.
 
@@ -33,29 +33,35 @@ I also bring full-stack experience to projects, connecting user-facing interface
 
 ---
 
-## 02 / Technical skills · مهارت‌های فنی
+## ⚡ 02 / Technical skills · مهارت‌های فنی
 
 **Front-end engineering**
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-111827?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+<p>
+  <img src="./assets/icons/react.svg" width="94" alt="React"/>
+  <img src="./assets/icons/next.svg" width="94" alt="Next.js"/>
+  <img src="./assets/icons/javascript.svg" width="94" alt="JavaScript"/>
+  <img src="./assets/icons/tailwind.svg" width="94" alt="Tailwind CSS"/>
+  <img src="./assets/icons/html.svg" width="94" alt="HTML5"/>
+  <img src="./assets/icons/css.svg" width="94" alt="CSS3"/>
+</p>
 
 **Development workflow & back-end**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+<p>
+  <img src="./assets/icons/git.svg" width="94" alt="Git"/>
+  <img src="./assets/icons/github.svg" width="94" alt="GitHub"/>
+  <img src="./assets/icons/node.svg" width="94" alt="Node.js"/>
+  <img src="./assets/icons/postgres.svg" width="94" alt="PostgreSQL"/>
+</p>
 
 **Artificial intelligence**
 
-![AI](https://img.shields.io/badge/Artificial_Intelligence-0F766E?style=for-the-badge)
-![AI Integration](https://img.shields.io/badge/AI_Integration-334155?style=for-the-badge)
-![AI Assisted Development](https://img.shields.io/badge/AI--Assisted_Development-115E59?style=for-the-badge)
+<p>
+  <img src="./assets/icons/ai.svg" width="94" alt="AI"/>
+  <img src="./assets/icons/ai-integration.svg" width="94" alt="AI Integration"/>
+  <img src="./assets/icons/ai-assisted.svg" width="94" alt="AI-assisted dev"/>
+</p>
 
 | Focus | حوزه تمرکز |
 | :--- | ---: |
@@ -66,7 +72,7 @@ I also bring full-stack experience to projects, connecting user-facing interface
 
 ---
 
-## 03 / Featured project · نمونه‌کار منتخب
+## 🚀 03 / Featured project · نمونه‌کار منتخب
 
 ### [PandNet ↗](https://pandnet.ir)
 
@@ -84,7 +90,7 @@ A Persian web platform for printing and internet café services. My work spans b
 
 ---
 
-## 04 / Let's build something together · همکاری
+## 🤝 04 / Let's build something together · همکاری
 
 I'm interested in meaningful web projects, product development and opportunities that bring modern front-end engineering and AI together.
 
