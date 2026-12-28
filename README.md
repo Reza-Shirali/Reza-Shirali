@@ -6,7 +6,7 @@
   <img src="./assets/reza-shirali.jpg" width="160" height="160" alt="Reza Shirali"/>
 </p>
 
-<h1 align="center">Reza Shirali | رضا شیرعلی</h1>
+<h1 align="center">Reza Shirali | رضا شیرالی</h1>
 <p align="center"><strong>Senior Front-End Developer · AI Specialist</strong><br/>توسعه‌دهنده ارشد فرانت‌اند | متخصص هوش مصنوعی</p>
 <p align="center">
   <a href="https://pandnet.ir"><img src="https://img.shields.io/badge/PORTFOLIO-PandNet-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
@@ -26,7 +26,7 @@ I also bring full-stack experience to projects, connecting user-facing interface
 
 ### درباره من
 
-من رضا شیرعلی، توسعه‌دهنده ارشد فرانت‌اند و متخصص هوش مصنوعی هستم. تمرکز من بر طراحی و توسعه وب‌سایت‌ها و وب‌اپلیکیشن‌های مدرن، واکنش‌گرا و کاربردی است؛ با تأکید بر کدنویسی تمیز، معماری کامپوننتی، تجربه کاربری و عملکرد مناسب.
+من رضا شیرالی، توسعه‌دهنده ارشد فرانت‌اند و متخصص هوش مصنوعی هستم. تمرکز من بر طراحی و توسعه وب‌سایت‌ها و وب‌اپلیکیشن‌های مدرن، واکنش‌گرا و کاربردی است؛ با تأکید بر کدنویسی تمیز، معماری کامپوننتی، تجربه کاربری و عملکرد مناسب.
 
 در کنار فرانت‌اند، تجربه توسعه فول‌استک را هم دارم و به استفاده کاربردی از هوش مصنوعی در محصولات دیجیتال و فرایند توسعه نرم‌افزار علاقه‌مندم.
 
